@@ -1,0 +1,64 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# CrewAI specific
+crewai_runs/
+*.log
+*.db
+*.sqlite
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints
+
+# Config and secrets
+*.env
+*.ini
+*.cfg
+*.toml
+*.yaml
+*.yml
+secrets.json
+
+# Build & distribution
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Caches
+.cache/
+.pytest_cache/
+.mypy_cache/
+.dask/
+.dvc/
+
+# Models and datasets
+models/
+checkpoints/
+*.pt
+*.pth
+*.h5
+*.ckpt
+*.onnx
+*.tflite
+*.joblib
+*.pkl
+
+# VSCode / IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,3 @@
+1. how to trigger an agent  , becuaue we can't run a crew for 24/7
+2.  how can  automate (not hardcoded) so that agents are chosen by themselver  ,we dont need to set it lineraily
+
